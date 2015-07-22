@@ -12,7 +12,6 @@ Current Books -
     
 JavaScript Pocket Book -- O'Reilly    
 JavaScript The Good Parts via Kindle    
-Enchant JS/HTML5    
      
 Books Recommended      
 
