@@ -17,9 +17,20 @@ Base Plan to be expanded.
    * Run through all definitions once per day.
    * Notate what definitions may need clarification.
 
-* ToDo MVC   
-* Chess Board    
-* TIY-UpVote    
+* ToDo MVC
+ * Functioning 7/28   
+* Chess Board  
+  * Aug. 5th 
+* TIY-Upvote
+  * Aug 9th
+
+***
+
+### Stretch
+  
+* Final Project
+  * Aug. 7th
+  * Approved and prepped for Demo   
 
     
 Current Books -    
