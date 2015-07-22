@@ -1,17 +1,22 @@
 Base Plan to be expanded.
 
-1). Coding Katas   
-2). At LEAST 3 coding blueprints   
-3). Code Pen    
-4). Code School: JavaScript Road Trip pt.1-4   
-5). Chess Board    
-6). TIY-UpVote    
-7). ToDo MVC   
+* Coding Katas   
+* At LEAST 3 coding blueprints   
+* Code Pen    
+* Code School: JavaScript Road Trip pt.1-4 
+  * [ ] pt.1
+  * [ ] pt.2
+  * [ ] pt.3
+  * [ ] pt.4 
+* Chess Board    
+* TIY-UpVote    
+* ToDo MVC   
     
 Current Books -    
     
-JavaScript Pocket Book -- O'Reilly    
-JavaScript The Good Parts via Kindle    
+JavaScript: Pocket Book -- O'Reilly    
+JavaScript: The Good Parts -- via Kindle  
+JavaScript: Just the Basics -- via Kindle   
      
 Books Recommended      
 
