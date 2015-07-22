@@ -18,7 +18,7 @@ Base Plan to be expanded.
    * Notate what definitions may need clarification.
 
 * ToDo MVC
- * Functioning 7/28   
+  * Functioning 7/28   
 * Chess Board  
   * Aug. 5th 
 * TIY-Upvote
