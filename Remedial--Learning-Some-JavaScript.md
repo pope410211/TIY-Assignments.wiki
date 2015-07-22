@@ -1,6 +1,6 @@
 Base Plan to be expanded.
 
-1). Coding Katasv   
+1). Coding Katas   
 2). At LEAST 3 coding blueprints   
 3). Code Pen    
 4). Code School: JavaScript Road Trip pt.1-4   
