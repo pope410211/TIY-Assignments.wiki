@@ -20,4 +20,3 @@ JavaScript: Just the Basics -- via Kindle
      
 Books Recommended      
 
-* [ ] 
