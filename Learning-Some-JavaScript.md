@@ -7,6 +7,7 @@ Base Plan to be expanded.
   * [ ] pt.4 
     * [ ] First Run Through To Be completed by end of day 7/22/15.
     * [ ] Second Run Through To Be completed by end of day 7/26/15.
+    * [ ] Third Run Through To Be completed w/out notes and videos
 
 * JavaScript `Koans`
 * 
