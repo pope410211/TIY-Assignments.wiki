@@ -4,7 +4,7 @@ Base Plan to be expanded.
 * At LEAST 3 coding blueprints   
 * Code Pen    
 * Code School: JavaScript Road Trip pt.1-4 
-  * [ ] pt.1
+  * [x] pt.1
   * [ ] pt.2
   * [ ] pt.3
   * [ ] pt.4 
