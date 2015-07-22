@@ -1,4 +1,4 @@
-Base Plan to be expanded.
+## Master Plan
 
 * Code School: JavaScript Road Trip pt.1-4 
   * [x] pt.1
@@ -22,9 +22,9 @@ Base Plan to be expanded.
 * ToDo MVC
   * Functioning 7/28   
 * Chess Board  
-  * Aug. 5th 
+  * [ ] Aug. 5th 
 * TIY-Upvote
-  * Aug 9th
+  * [ ] Aug 9th
 
 ***
 
@@ -37,25 +37,18 @@ Base Plan to be expanded.
 ***  
   
   
-Current Books -    
+##### Current Books -    
     
 JavaScript: Pocket Book -- O'Reilly    
 JavaScript: The Good Parts -- via Kindle  
 JavaScript: Just the Basics -- via Kindle   
      
-Books Recommended by al-the-x;
-    
-    
-    
-   
-   
-    
-   
-   
-   
-  
+##### Books Recommended by al-the-x;
+*
+*
+* 
+***
 * **_`END OF DAY`_** refers to before bed...
-
 
 
 
