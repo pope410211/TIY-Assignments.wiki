@@ -31,7 +31,7 @@ Books Recommended by al-the-x;
    
    
   
-* *_END OF DAY_* refers to before bed...
+* **_`END OF DAY`_** refers to before bed...
 
 
 
