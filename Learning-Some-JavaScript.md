@@ -16,7 +16,9 @@ Base Plan to be expanded.
    * Minimum of 10 new definitions a day - for 5 days.
    * Run through all definitions once per day.
    * Notate what definitions may need clarification.
-
+* Typmanus Blueprints
+  * 3
+     * Done by 7/25/15
 * ToDo MVC
   * Functioning 7/28   
 * Chess Board  
