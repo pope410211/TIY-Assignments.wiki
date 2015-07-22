@@ -10,10 +10,17 @@ Base Plan to be expanded.
     * [ ] Third Run Through To Be completed w/out notes and videos
 
 * JavaScript `Koans`
-* 
+  * [ ] fully completed by end of day 7/23/15
+  * [ ] again on 7/27/15
+* Additional Hand Written Flash Card Definitions.
+   * Minimum of 10 new definitions a day - for 5 days.
+   * Run through all definitions once per day.
+   * Notate what definitions may need clarification.
+
+* ToDo MVC   
 * Chess Board    
 * TIY-UpVote    
-* ToDo MVC   
+
     
 Current Books -    
     
