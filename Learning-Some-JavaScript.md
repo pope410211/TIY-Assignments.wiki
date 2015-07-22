@@ -34,7 +34,9 @@ Base Plan to be expanded.
   * Aug. 7th
   * Approved and prepped for Demo   
 
-    
+***  
+  
+  
 Current Books -    
     
 JavaScript: Pocket Book -- O'Reilly    
