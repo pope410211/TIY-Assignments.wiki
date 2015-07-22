@@ -1,13 +1,15 @@
 Base Plan to be expanded.
 
-* Coding Katas   
-* At LEAST 3 coding blueprints   
-* Code Pen    
 * Code School: JavaScript Road Trip pt.1-4 
   * [x] pt.1
   * [ ] pt.2
   * [ ] pt.3
   * [ ] pt.4 
+    * [ ] First Run Through To Be completed by end of day 7/22/15.
+    * [ ] Second Run Through To Be completed by end of day 7/26/15.
+
+* JavaScript `Koans`
+* 
 * Chess Board    
 * TIY-UpVote    
 * ToDo MVC   
@@ -18,5 +20,25 @@ JavaScript: Pocket Book -- O'Reilly
 JavaScript: The Good Parts -- via Kindle  
 JavaScript: Just the Basics -- via Kindle   
      
-Books Recommended      
+Books Recommended by al-the-x;
+    
+    
+    
+   
+   
+    
+   
+   
+   
+  
+* *_END OF DAY_* refers to before bed...
+
+
+
+
+
+
+
+
+
 
