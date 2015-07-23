@@ -18,7 +18,7 @@
   * Part 3
 * Typmanus Blue Print
   * Nested Accordion
-  * Full Width Tabs
+    * Planning
 
 ***
 
@@ -30,17 +30,18 @@
 * **DUE**
   * Typmanus Blue Print(s)
     * Nested Accordion
+      * Planning
+      * completed project
     * Full Width Tabs
+      * Start Planning
 * Code Wars
 
 ***
 
 ###### 04--Saturday-Scaffolding    
 
-* Github Profile
-  * Can switch between personal and Octocat in GitHub.
-  * Can change tabs (Repo's etc)
-  * Is Responsive
+* Full Width Tabs
+      * work on - complete
 * JavaScript Road Trip
   * Part 1
   * Part 2
@@ -48,7 +49,11 @@
 ***
 ###### 05--Sunday-Scaffolding    
 
-* Cont'd - Github Profile
+* Github Profile
+  * Planning
+    * Can switch between personal and Octocat in GitHub.
+    * Can change tabs (Repo's etc)
+    * Is Responsive
 * JavaScript Road Trip
   * Part 2
   * Part 3
@@ -57,14 +62,12 @@
 
 #### 06--Monday-Scaffolding--7/27/15 
 
-* **DUE**
+* Cont'd
   * Github Profile
 * JavaScript Road Trip
   * Part 3
   * Part 4  
-* __START__
-  * Typmanus Blue Print
-    * Responsive Product Grid  
+  
 
 ***  
 
@@ -74,8 +77,11 @@
   * Part 4
 * JQuery
   * Part 1
-* Cont'd Responsive Product Grid   
-  
+* Cont'd Github Profile
+* __START__
+  * Typmanus Blue Print
+    * Responsive Product Grid  
+      * Planning
 ***  
 #### 08--Wednesday-Scaffolding--7/29/15  
 
@@ -84,10 +90,10 @@
 * Shaping up with Angular
   * Part 1
 * **DUE**
-  * Completed Responsive Product Grid
+  * GitHub Profile
 * Code Wars
-* Planning
-  * Chess Board
+* Cont'd
+  * Responsive Product Grid
 
 ***
 ###### 09--Thursday-Adding-Electric-?  
@@ -96,19 +102,23 @@
   * Part 1
 * Shaping up with Angular
   * Part 2
-* Plan Complete
-  * Yak-Shaved Chess Board  
+* Finish
+  * Responsive Product Grid
+* Start
+  * Chess Board
+    * Planning
 
 ***  
 
-#### 10--Friday-Adding-Electric-?--7/31/15 
+#### 10--Friday-Adding-Electric-?--7/31/15   
+
 * **DUE**
-  * Yak-Shaved
-  * Plan Approved
+  * Responsive Product Grid
+  * Plan Approved  
+    * Start Yak-Shaving
 * JQuery
   * Part 1
   * Part 2
-* Start Chess Board
   
 ***  
   
