@@ -30,7 +30,7 @@
 * **DUE**
   * Typmanus Blue Print(s)
     * Nested Accordion
-      * Planning
+      * [Planning](https://github.com/pope410211/TIY-Assignments/issues/30)
       * completed project
     * Full Width Tabs
       * Start Planning
