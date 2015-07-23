@@ -154,7 +154,6 @@
   
 * Final Project
   * Aug. 21
-  * Approved and prepped for Demo   
 
 ***  
   
