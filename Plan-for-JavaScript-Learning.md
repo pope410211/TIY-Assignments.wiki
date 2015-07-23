@@ -161,18 +161,11 @@
 ***  
   
   
-##### Current Books -    
-    
-JavaScript: Pocket Book -- O'Reilly    
-JavaScript: The Good Parts -- via Kindle  
-JavaScript: Just the Basics -- via Kindle   
+##### Books to help -    
+* [**Eloquent JavaScript**](http://eloquentjavascript.net/01_values.html#c_pMHkELf8+H)
+* [**JavaScript Guide**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+ 
      
-##### Books Recommended by al-the-x;
-*
-*
-* 
-***
-* **_`END OF DAY`_** refers to before bed...
 
 
 
