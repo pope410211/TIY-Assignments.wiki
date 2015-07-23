@@ -18,7 +18,7 @@
     * LVL 2 & 3
 * Typmanus Blue Print
   * Nested Accordion
-    * Planning
+    * [Planning](https://github.com/pope410211/TIY-Assignments/issues/30)
 
 ***
 
