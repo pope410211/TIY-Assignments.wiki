@@ -14,8 +14,8 @@
 ###### 02--Thursday--Foundations-Part-2  
 
 * JavaScript Road Trips
-  * Part 2
-  * Part 3
+  * Part 1
+    * LVL 2 & 3
 * Typmanus Blue Print
   * Nested Accordion
     * Planning
@@ -25,8 +25,8 @@
 #### 03--Friday-07-24-2015- Foundations  
 
 * JavaScript Road Trips
-  * Part 3
   * Part 1
+  * LVL 3 & 1
 * **DUE**
   * Typmanus Blue Print(s)
     * Nested Accordion
@@ -44,7 +44,7 @@
       * work on - complete
 * JavaScript Road Trip
   * Part 1
-  * Part 2
+    * Run Through NO HELP
 
 ***
 ###### 05--Sunday-Scaffolding    
@@ -56,7 +56,7 @@
     * Is Responsive
 * JavaScript Road Trip
   * Part 2
-  * Part 3
+    * LVL 1 & 2
 
 ***  
 
@@ -65,8 +65,8 @@
 * Cont'd
   * Github Profile
 * JavaScript Road Trip
-  * Part 3
-  * Part 4  
+  * Part 2
+    * LVL 2 & 3 
   
 
 ***  
@@ -74,9 +74,8 @@
 ###### 07--Tuesday-Scaffolding   
 
 * JavaScript Road Trip
-  * Part 4
-* JQuery
-  * Part 1
+  * Part 2
+   * LVL 3 & 4
 * Cont'd Github Profile
 * __START__
   * Typmanus Blue Print
@@ -85,10 +84,9 @@
 ***  
 #### 08--Wednesday-Scaffolding--7/29/15  
 
-* JQuery
-  * Part 1
-* Shaping up with Angular
-  * Part 1
+* JavaScript Road Trip
+  * Part 2
+   * LVL 4 & 5
 * **DUE**
   * GitHub Profile
 * Code Wars
@@ -98,10 +96,10 @@
 ***
 ###### 09--Thursday-Adding-Electric-?  
 
-* JQuery
-  * Part 1
-* Shaping up with Angular
+* JavaScript Road Trip
   * Part 2
+   * LVL 5 & 1
+   
 * Finish
   * Responsive Product Grid
 * Start
@@ -116,9 +114,9 @@
   * Responsive Product Grid
   * Plan Approved  
     * Start Yak-Shaving
-* JQuery
-  * Part 1
+* JavaScript Road Trip
   * Part 2
+   * Run through no help.
   
 ***  
   
@@ -134,7 +132,7 @@
 * Chess Board
 * JQuery
  * Part 1
- * Part 2  
+   * LVL 2 & 3  
 
 ***
   
@@ -142,7 +140,7 @@
 * Chess Board
 * JQuery
  * Part 1
- * Part 2  
+   * LVL 3 & 4 & 5
 
 
 
@@ -155,7 +153,7 @@
 ### Stretch
   
 * Final Project
-  * Aug. 7th
+  * Aug. 21
   * Approved and prepped for Demo   
 
 ***  
