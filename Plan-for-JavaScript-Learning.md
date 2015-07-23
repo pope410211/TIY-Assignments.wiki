@@ -11,7 +11,7 @@
 
 ***
 
-###### 02--Thursday--Foundations-Part-2  
+#### 02--Wednesday--Foundations-Part-2  
 
 * JavaScript Road Trips
   * Part 1
