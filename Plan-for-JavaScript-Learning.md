@@ -109,15 +109,36 @@
   * Part 1
   * Part 2
 * Start Chess Board
+  
+***  
+  
+###### 11--Saturday-Adding-Electric-?--8/1/15  
+* Chess Board
+* JQuery
+ * Part 1
+ * Part 2  
+
+***  
+
+###### 11--Sunday-Adding-Electric-?--8/2/15  
+* Chess Board
+* JQuery
+ * Part 1
+ * Part 2  
+
+***
+  
+#### 12--Monday-Adding-Electric-?--8/3/15  
+* Chess Board
+* JQuery
+ * Part 1
+ * Part 2  
 
 
 
 
- 
-* Chess Board  
-  * [ ] Aug. 5th 
-* TIY-Upvote
-  * [ ] Aug 9th
+
+
 
 ***
 
