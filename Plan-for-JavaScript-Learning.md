@@ -1,26 +1,80 @@
-## Master Plan
+###### 01--Wednesday--Foundations  
 
-* Code School: JavaScript Road Trip pt.1-4 
-  * [x] pt.1
-  * [ ] pt.2
-  * [ ] pt.3
-  * [ ] pt.4 
-    * [ ] First Run Through To Be completed by end of day 7/22/15.
-    * [ ] Second Run Through To Be completed by end of day 7/26/15.
-    * [ ] Third Run Through To Be completed w/out notes and videos
+* JavaScritpt Road Trip
+  * Part 1 
+  * Part 2
+* Definitions 
+  * 10-FlashCards
+* Typmanus Blue Prints
+  * Clean out directories 
+*Plan for Remedial JavaScript in-depth.
 
-* JavaScript `Koans`
-  * [ ] fully completed by end of day 7/23/15
-  * [ ] again on 7/27/15
-* Additional Hand Written Flash Card Definitions.
-   * Minimum of 10 new definitions a day - for 5 days.
-   * Run through all definitions once per day.
-   * Notate what definitions may need clarification.
-* Typmanus Blueprints
-  * 3
-     * Done by 7/25/15
-* ToDo MVC
-  * Functioning 7/28   
+***
+
+###### 02--Thursday--Foundations-Part-2  
+
+* JavaScript Road Trips
+  * Part 2
+  * Part 3
+* Typmanus Blue Print
+  * Nested Accordion
+  * Full Width Tabs
+
+***
+
+#### 03--Friday-07-24-2015- Foundations  
+
+* JavaScript Road Trips
+  * Part 3
+  * Part 1
+* **DUE**
+  * Typmanus Blue Print(s)
+    * Nested Accordion
+    * Full Width Tabs
+* Code Wars
+
+***
+
+###### 04--Saturday-Scaffolding    
+
+* Github Profile
+  * Can switch between personal and Octocat in GitHub.
+  * Can change tabs (Repo's etc)
+  * Is Responsive
+* JavaScript Road Trip
+  * Part 1
+  * Part 2
+
+***
+###### 05--Sunday-Scaffolding    
+
+* Cont'd - Github Profile
+* JavaScript Road Trip
+  * Part 2
+  * Part 3
+
+***
+#### 06--Monday-Scaffolding--7/27/15 
+
+* **DUE**
+  * Github Profile
+* JavaScript Road Trip
+  * Part 3
+  * Part 4  
+* __START__
+  * Typmanus Blue Print
+    * Responsive Product Grid
+***
+###### 07--Tuesday-Scaffolding   
+
+* JavaScript Road Trip
+  * Part 4
+  * Part 1
+* 
+
+
+
+ 
 * Chess Board  
   * [ ] Aug. 5th 
 * TIY-Upvote
