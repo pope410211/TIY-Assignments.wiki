@@ -150,7 +150,7 @@
 
 ***
 
-### Stretch
+### Final
   
 * Final Project
   * Aug. 21
